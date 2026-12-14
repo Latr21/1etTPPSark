@@ -1,0 +1,4 @@
+# Données téléchargées (1 Go) : à récupérer avec python telecharger.py
+data/
+.DS_Store
+.ipynb_checkpoints/
